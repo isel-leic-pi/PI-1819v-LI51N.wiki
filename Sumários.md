@@ -1,12 +1,13 @@
 
 - [Aula 01 - Apresentação](#aula-01---apresenta%C3%A7%C3%A3o)
 - [Aula 02 - Enquadramento da UC de PI. Linguagem JavaScript e plataforma Node.js](#aula-02---enquadramento-da-uc-de-pi-linguagem-javascript-e-plataforma-nodejs)
+- [Aula 03 - Linguagem JavaScript: Variáveis e *scope*, tipos primitivos, objetos e arrays](#aula-03---linguagem-javascript-vari%C3%A1veis-e-scope-tipos-primitivos-objetos-e-arrays)
 
 ---
 
 # Aula 01 - Apresentação
 
-_20-02-2019 (20:00/23h00 - G.2.06/LS2)_
+_20-02-2019 (20:00/23h00 - G.2.06)_
 
 **Sumário**
 
@@ -19,6 +20,8 @@ _20-02-2019 (20:00/23h00 - G.2.06/LS2)_
 
 # Aula 02 - Enquadramento da UC de PI. Linguagem JavaScript e plataforma Node.js
 
+_22-02-2019 (18:30/20h00 - G.0.13)_
+
 - World Wide Web (WWW)
   - História
   - Arquitetura
@@ -26,7 +29,7 @@ _20-02-2019 (20:00/23h00 - G.2.06/LS2)_
     - Servidor de hipertexto
     - Protocolo de interação entre cliente e servidor (*Hypertext Transfer Protocol*)
 
-- Arquitectura Cliente <=> Servidor
+- Arquitetura Cliente <=> Servidor
 - Distinção entre tecnologias Web de cliente (browser) e servidor.
   - Cliente: HTML, CSS, JavaScript
   - Servidor: **Node.js**, PHP, Java, .NET, C/C++, etc.
@@ -41,3 +44,56 @@ _20-02-2019 (20:00/23h00 - G.2.06/LS2)_
 - [npm](https://www.npmjs.com/)
 - [nodeschool.io](https://nodeschool.io/)
 - [TPC 01](TPC#tpc-01)
+
+---
+
+# Aula 03 - Linguagem JavaScript: Variáveis e *scope*, tipos primitivos, objetos e arrays
+
+_27-02-2019 (20:00/23h00 - G.2.06)_
+
+- V8 JavaScript Engine projeto open-source de uma máquina virtual da Google, parte integrante do Browser Chrome, lançado em 2008.
+- **V8** como um **Ambiente Virtual de Execução** com as mesmas características de outros ambientes como JVM, ou CLR.
+- Os componentes são distribuídos em código fonte JavaScript, podendo o JavaScript ter também uma perspetiva de linguagem intermédia como target de compiladores de linguagens como o Scala, Clojure, entre outras.
+- O ambiente Node.js concilia a **máquina virtual V8 + modelo de distribuição e reutilização de componentes** -- **NPM** package manager
+
+- Standard de uma linguagem de script. **ECMA – 262**
+
+- Evolução histórica do Javascript desde o seu aparecimento em 1995 com o objetivo inicial de uma linguagem de scripting para o browser, até à versão EcmaScript 6
+
+- Ambiente de desenvolvimento:
+  - Editor e.g. Visual Code, Notepad++, InteliJ, etc.
+  - Modo use strict
+  - **ESLint** -- Javascript linter
+  
+- Análise das características da linguagem de programação Javascript como: dinâmica, funcional, untyped, e interpretada.
+
+- Scopes:
+  - `let` e `const` – variáveis que **NÃO** podem ser usadas fora do bloco em que foram declaradas. _Temporal Dead Zone_
+  - `var` - scope da função onde é declarada. Recomendação de **NÃO** usar.   
+- Sistema de tipos EcmaScript edição 6: `Object` e **Primitivos** (todos os outros que não são `Object`)
+- Tipos Primitivos: `Undefined`, `Null`, `Boolean`, `Number`, `String`.
+- operador `typeof` e `instanceof`
+- Objetos
+  - Um **objeto** em JavaScript é um contentor de pares nome-valor!
+  - **Objeto Literal**: `{ prop1: valor1, prop: valor2, …}`
+  - **propriedades** são membros de um objeto que armazenam valores.
+  - Uma propriedade que armazena uma função é um **método**
+  - Introspeção sobre objectos em Javascript  (comparação com Reflexão via .Net ou Java):
+    - Enumeração sobre nomes das propriedades  de um objeto – `for(var key in objRef)`
+    - Aceder a uma **propriedade** com nome dado por uma expressão: `obj[exp]`
+    - Chamar um método com nome dado por uma expressão: `obj[exp]()`
+- Arrays
+  - Arrays literais: [“elem1”, , “elem2”] -- a posição 1 fica com o elemento undefined
+  - Crescem automaticamente, como List do Java ou .Net
+  - Não são tipificados, logo são heterogéneos.
+  - Os elementos são obtidos por uma chave numérica, ou em string, tal como para as outras propriedades
+  - A principal diferença para os objetos é que têm uma propriedade length.
+  
+---
+
+**Recursos**
+
+- [Código da aula](https://github.com/isel-leic-pi/PI-1819v-LI51N/commit/5eee7052f90301360e13dcd04d47f072120f5535)
+- [V8 wiki](https://github.com/v8/v8/wiki)
+- [ECMA-262](https://www.ecma-international.org/publications/files/ECMA-ST/Ecma-262.pdf) - Especificação/norma da linguagem JavaScript (aka. ECMAScript)
+- [Data Structures: Chapter 4: Objects and Arrays](https://eloquentjavascript.net/04_data.html)
