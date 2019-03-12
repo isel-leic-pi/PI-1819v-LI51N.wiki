@@ -2,6 +2,7 @@
 - [Aula 01 - Apresentação](#aula-01---apresenta%C3%A7%C3%A3o)
 - [Aula 02 - Enquadramento da UC de PI. Linguagem JavaScript e plataforma Node.js](#aula-02---enquadramento-da-uc-de-pi-linguagem-javascript-e-plataforma-nodejs)
 - [Aula 03 - Linguagem JavaScript: Variáveis e *scope*, tipos primitivos, objetos e arrays](#aula-03---linguagem-javascript-vari%C3%A1veis-e-scope-tipos-primitivos-objetos-e-arrays)
+- [Aula 04 - Linguagem JavaScript: Funções](#aula-04---linguagem-javascript-fun%C3%A7%C3%B5es)
 
 ---
 
@@ -97,3 +98,31 @@ _27-02-2019 (20:00/23h00 - G.2.06)_
 - [V8 wiki](https://github.com/v8/v8/wiki)
 - [ECMA-262](https://www.ecma-international.org/publications/files/ECMA-ST/Ecma-262.pdf) - Especificação/norma da linguagem JavaScript (aka. ECMAScript)
 - [Data Structures: Chapter 4: Objects and Arrays](https://eloquentjavascript.net/04_data.html)
+
+---
+
+# Aula 04 - Linguagem JavaScript: Funções
+
+_01-03-2019 (18:30/20h00 - G.0.13)_
+
+- As funções são declaradas como literais que criam um valor função. 3 formas:
+  - função sem nome - definição de função - e.g. `function () {}` (função anónima)
+  - função com nome - declaração de função - e.g. `function foo()` {}
+  - _arrow function_ e.g. `() => {}` (função anónima)
+- Uma função tem uma propriedade `name` que guarda o nome declarado na função.
+- Funções anónimas têm a propriedade `name` igual a _string_ vazia (`""`).
+- O nome da variável que refere uma função != da propriedade name dessa função
+- O número de argumentos, não tem que coincidir com o número de parâmetros
+- *Scope* (visibilidade) de uma função e de um bloco.
+- *Closure* de uma função:
+  - Criado um novo por cada invocação da função
+  - Pode ter um tempo de vida superior à execução dessa chamada à função, se ficarem acessíveis funções criadas nessa chamada
+
+---
+
+**Recursos**
+
+- [Código da aula](https://github.com/isel-leic-pi/PI-1819v-LI51N/commit/3a964768712ae075095a082890419d7a2fbf0d7d)
+- [Eloquent Java Script - Capítulo 3](https://eloquentjavascript.net/03_functions.html)
+
+---
