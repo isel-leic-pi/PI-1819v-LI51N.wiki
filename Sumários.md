@@ -6,6 +6,7 @@
 - [Aula 05 - Linguagem JavaScript: Funções (continuação)](#aula-05---linguagem-javascript-fun%C3%A7%C3%B5es-continua%C3%A7%C3%A3o)
 - [Aula 06 - JavaScript: funções em prototype de Array e `this` em *arrow functions*](#aula-06---javascript-fun%C3%A7%C3%B5es-em-prototype-de-array-e-this-em-arrow-functions)
 - [Aula 07 - Node.js: Introdução](#aula-07---nodejs-introdu%C3%A7%C3%A3o)
+- [Aula 08 - Node.js: Objeto `process`. Criação de módulos](#aula-08---nodejs-objeto-process-cria%C3%A7%C3%A3o-de-m%C3%B3dulos)
 
 ---
 
@@ -240,5 +241,32 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
     - Reading and Writing Files Asynchronously
 - [Node.js documentation](https://nodejs.org/en/docs/)
 - [Módulo `fs`](https://nodejs.org/dist/latest-v11.x/docs/api/fs.html)
+  
+---
+
+# Aula 08 - Node.js: Objeto `process`. Criação de módulos
+
+_15-03-2019 (18:30/20h00 - G.0.13)_
+
+- `process.argv` - _arguments vector_ -- argumentos da linha de comando.
+- **template strings** -- suporte para _expression interpolation_ `=>` `${expression}`
+- **Idiomatic Node.js callback convention** -- `(err, data) => void`:
+  - Sucesso: `err` é `null` ou `undefined`
+  - Falha: `err` tem um objecto `Error`
+
+- Definição de um módulo en Node.js
+  - É exportado o que estiver em `module.exports`
+  - Esta propriedade é iniciada com um objeto vazio.
+  - Podem ser acrescentadas propriedades a esse objeto: Exº `module.exports.prop1 = ...`
+  - O objeto pode ser substituído por um novo: Exº `module.exports = ...`
+  - É comum módulos retornarem um objeto função: Exº `module.exports = function() { }`
+
+---
+
+**Recursos**
+
+- [Código da aula](https://github.com/isel-leic-pi/PI-1819v-LI51N/commit/b778ab3258b706c14b59b69e8ab1a8fef5b855d8)
+- [Objeto `Process`](https://nodejs.org/dist/latest-v11.x/docs/api/process.html#process_process)
+- [Módulos em node.js](https://nodejs.org/dist/latest-v11.x/docs/api/modules.html)
   
 ---
