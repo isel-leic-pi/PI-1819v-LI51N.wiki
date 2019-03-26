@@ -7,6 +7,7 @@
 - [Aula 06 - JavaScript: funções em prototype de Array e `this` em *arrow functions*](#aula-06---javascript-fun%C3%A7%C3%B5es-em-prototype-de-array-e-this-em-arrow-functions)
 - [Aula 07 - Node.js: Introdução](#aula-07---nodejs-introdu%C3%A7%C3%A3o)
 - [Aula 08 - Node.js: Objeto `process`. Criação de módulos](#aula-08---nodejs-objeto-process-cria%C3%A7%C3%A3o-de-m%C3%B3dulos)
+- [Aula 09 - Node.js: Networking](#aula-09---nodejs-networking)
 
 ---
 
@@ -270,3 +271,40 @@ _15-03-2019 (18:30/20h00 - G.0.13)_
 - [Módulos em node.js](https://nodejs.org/dist/latest-v11.x/docs/api/modules.html)
   
 ---
+
+# Aula 09 - Node.js: Networking
+
+_20-03-2019 (20:00/23h00 - G.2.06)_
+
+- Serviços de Rede: 1) **ligam** _endpoints_ e 2) **transmitem** dados entre os endpoints.
+- Serviços Socket TCP, servidor - cliente:
+  - servidor - _bind_ num porto com número.
+  - clientes - _connect_ ao porto do servidor.
+  
+- _Networking_, modulo `require(‘net’)`
+- `server = require(‘net’).createServer(socket => void )`
+- `server.listen(port)` -- vincula o port especificado
+- `Socket` é do tipo `EventEmitter` e permite escutar nos eventos. e.g. `socket.on('close', () => void)`
+- Ex: servidor envia ao cliente notificações de:
+  - início de escuta sobre o ficheiro
+  - alterações sobre o ficheiro
+- Implementação do servidor e teste a partir de uma consola com **telnet**
+
+- Definição dos handlers dos eventos
+  - do servidor: `listen`, `connection` e `error`
+  - do socket: `error` e `close`
+
+- Módulo `events`
+  - Classe de objetos `Event Emitter`
+
+---
+
+**Recursos**
+
+- Código da aula
+  - [Commit 1](https://github.com/isel-leic-pi/PI-1819v-LI51N/commit/05198b438dc33d7f0146f147228162ebf21f5cbd)
+  - [Commit 2](https://github.com/isel-leic-pi/PI-1819v-LI51N/commit/15ec4f215261108ae949f63fc09bab0a3feaa4cc)
+- [Módulo `net`](https://nodejs.org/dist/latest-v11.x/docs/api/net.html)
+- [Event Emitter](https://nodejs.org/dist/latest-v11.x/docs/api/events.html#events_class_eventemitter)
+- [Node.js 8 the right way (2nd Edition)](https://pragprog.com/book/jwnode2/node-js-8-the-right-way)
+  - Capítulo 3 - Listening for Socket Connections
