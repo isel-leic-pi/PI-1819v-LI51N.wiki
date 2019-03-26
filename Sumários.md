@@ -3,6 +3,7 @@
 - [Aula 02 - Enquadramento da UC de PI. Linguagem JavaScript e plataforma Node.js](#aula-02---enquadramento-da-uc-de-pi-linguagem-javascript-e-plataforma-nodejs)
 - [Aula 03 - Linguagem JavaScript: Variáveis e *scope*, tipos primitivos, objetos e arrays](#aula-03---linguagem-javascript-vari%C3%A1veis-e-scope-tipos-primitivos-objetos-e-arrays)
 - [Aula 04 - Linguagem JavaScript: Funções](#aula-04---linguagem-javascript-fun%C3%A7%C3%B5es)
+- [Aula 05 - Linguagem JavaScript: Funções (continuação)](#aula-05---linguagem-javascript-fun%C3%A7%C3%B5es-continua%C3%A7%C3%A3o)
 
 ---
 
@@ -79,7 +80,7 @@ _27-02-2019 (20:00/23h00 - G.2.06)_
   - **Objeto Literal**: `{ prop1: valor1, prop: valor2, …}`
   - **propriedades** são membros de um objeto que armazenam valores.
   - Uma propriedade que armazena uma função é um **método**
-  - Introspeção sobre objectos em Javascript  (comparação com Reflexão via .Net ou Java):
+  - Introspeção sobre objetos em Javascript  (comparação com Reflexão via .Net ou Java):
     - Enumeração sobre nomes das propriedades  de um objeto – `for(var key in objRef)`
     - Aceder a uma **propriedade** com nome dado por uma expressão: `obj[exp]`
     - Chamar um método com nome dado por uma expressão: `obj[exp]()`
@@ -126,3 +127,47 @@ _01-03-2019 (18:30/20h00 - G.0.13)_
 - [Eloquent Java Script - Capítulo 3](https://eloquentjavascript.net/03_functions.html)
 
 ---
+
+# Aula 05 - Linguagem JavaScript: Funções (continuação)
+
+_06-03-2019 (20:00/23h00 - G.2.06)_
+
+- Todas as funções recebem dois parâmetros implícitos: `this` e `arguments`
+- `arguments` é uma coleção com o mesmo comportamento de _array_ mas sem os seus métodos
+
+- 4 formas de chamar uma função:
+  1. Como uma função -- this igual a undefined
+  2. Como um método -- this igual ao target e.g. `target.methodName()`
+  3. Como construtor -- this igual ao objeto criado e.g. `new funcName()`
+  4. com apply() ou call()
+
+- Função Construtora - Chamada realizada com o operador prefixo `new`
+  - O operador `new` altera o significado do `this` que refere o objecto criado;
+  - O construtor retorna implicitamente o novo objecto (`this`) a não ser que haja retorno explícito;
+  - Função Construtora --- tem uma propriedade explícita `prototype`;
+  - Utilização de `Function::call()` para chamar um construtor "base"
+
+- _Prototypes_
+  - Objeto ––– `constructor` –––> função Construtora (código) ––– `prototype` –––> objeto Protótipo.
+  - O protótipo tem a semântica do padrão de desenho Prototype
+  - O protótipo serve de “modelo” à criação de novos objectos
+  - Cada objecto tem uma propriedade implícita que refere o seu protótipo.
+  - Exemplos de actualização do `prototype` e reflexo nos objectos com esse `prototype`
+  - __proto__ -- !!!!Não standard!!!!!!
+  - `Object.create(prototipo)` -- cria um novo objecto cujo protótipo é o parâmetro recebido
+  - `Object.setPrototypeOf()`
+  - `Object.getPrototypeOf()`
+  - _Properties Lookup_ (**o objecto tem precedência sobre o protótipo**)
+    - Primeiro procura no objecto uma propriedade com o nome igual
+    - Caso não encontre, então procura no prototype uma propriedade com esse nome
+prototype chain
+  - Sobreposição de propriedades e comportamento do _prototype chain_
+- Modo `strict`
+
+---
+
+**Recursos**
+
+- [Código da aula](https://github.com/isel-leic-pi/PI-1819v-LI51N/commit/451ef8689e9ddb05632da8c2bd0c1b5c8bd5fec8)
+- [Eloquent Java Script - Capítulo 6](https://eloquentjavascript.net/06_object.html)
+- [strict mode](http://devdocs.io/javascript/strict_mode)
