@@ -8,6 +8,7 @@
 - [Aula 07 - Node.js: Introdução](#aula-07---nodejs-introdu%C3%A7%C3%A3o)
 - [Aula 08 - Node.js: Objeto `process`. Criação de módulos](#aula-08---nodejs-objeto-process-cria%C3%A7%C3%A3o-de-m%C3%B3dulos)
 - [Aula 09 - Node.js: Networking](#aula-09---nodejs-networking)
+- [Aula 10 - Node.js: Networking - part 2](#aula-10---nodejs-networking---part-2)
 
 ---
 
@@ -308,3 +309,26 @@ _20-03-2019 (20:00/23h00 - G.2.06)_
 - [Event Emitter](https://nodejs.org/dist/latest-v11.x/docs/api/events.html#events_class_eventemitter)
 - [Node.js 8 the right way (2nd Edition)](https://pragprog.com/book/jwnode2/node-js-8-the-right-way)
   - Capítulo 3 - Listening for Socket Connections
+
+---
+
+# Aula 10 - Node.js: Networking - part 2
+
+_22-03-2019 (18:30/20h00 - G.0.13)_
+
+- `JSON.stringfy` e `JSON.parse`
+- Implementação de um protocolo baseado em JSON: *Line Delimited Json* - **LDJ**
+  - Sintaxe (formato e delimitação) das mensagens
+  - Semântica (significado) de cada mensagem e do seu conteúdo
+- Implementação do serviço de monitorização de ficheiros usando o LDJ
+
+---
+
+**Recursos**
+
+- Código da aula
+  - [Commit 1](https://github.com/isel-leic-pi/PI-1819v-LI51N/commit/d8b47cfe7d230d8b75c3fad4a87ccb0f890320a1)
+  - [Commit 2](https://github.com/isel-leic-pi/PI-1819v-LI51N/commit/657995ed155a2a3c99c849404f873eef863dc393)
+  - [Node.js 8 the right way (2nd Edition)](https://pragprog.com/book/jwnode2/node-js-8-the-right-way)
+  - Capítulo 3 - Implementing a Messaging Protocol
+- [TPC 4](tpc#tpc-04)
