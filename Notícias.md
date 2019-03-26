@@ -2,6 +2,7 @@
 Todas as notícias da turma LI51N de PI são publicadas nesta página.
 
 - [Formação dos grupos e criação dos repositórios no Github](#forma%C3%A7%C3%A3o-dos-grupos-e-cria%C3%A7%C3%A3o-dos-reposit%C3%B3rios-no-github)
+- [Trabalho Prático - Parte 1</a>](#trabalho-pr%C3%A1tico---parte-1a)
 
 ---
 
@@ -19,3 +20,9 @@ No repositório do aluno definido no ponto 3, criar um repositório privado com 
 Nesse repositório, atribuir permissões de leitura ao user `lfalcao-isel` e de escrita aos restantes elementos do grupo.
 
 ---
+
+# Trabalho Prático - Parte 1</a>
+
+<small>_26/03/2010_</small>
+
+Já está disponível o das [parte 1](PI-1819-2-Trab-P1) do trabalho prático.
