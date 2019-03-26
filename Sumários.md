@@ -4,6 +4,7 @@
 - [Aula 03 - Linguagem JavaScript: Variáveis e *scope*, tipos primitivos, objetos e arrays](#aula-03---linguagem-javascript-vari%C3%A1veis-e-scope-tipos-primitivos-objetos-e-arrays)
 - [Aula 04 - Linguagem JavaScript: Funções](#aula-04---linguagem-javascript-fun%C3%A7%C3%B5es)
 - [Aula 05 - Linguagem JavaScript: Funções (continuação)](#aula-05---linguagem-javascript-fun%C3%A7%C3%B5es-continua%C3%A7%C3%A3o)
+- [Aula 06 - JavaScript: funções em prototype de Array e `this` em *arrow functions*](#aula-06---javascript-fun%C3%A7%C3%B5es-em-prototype-de-array-e-this-em-arrow-functions)
 
 ---
 
@@ -171,3 +172,22 @@ prototype chain
 - [Código da aula](https://github.com/isel-leic-pi/PI-1819v-LI51N/commit/451ef8689e9ddb05632da8c2bd0c1b5c8bd5fec8)
 - [Eloquent Java Script - Capítulo 6](https://eloquentjavascript.net/06_object.html)
 - [strict mode](http://devdocs.io/javascript/strict_mode)
+
+---
+
+# Aula 06 - JavaScript: funções em prototype de Array e `this` em *arrow functions* 
+
+_08-03-2019 (18:30/20h00 - G.0.13)_
+
+- A maioria das funções par manipulação de _arrays_ estão no seu prototype. Exemplos de utilização: `filter`, `foreach`, `push`, `pop`, `map`
+
+- Nas _arrow functions_ comportamento relativo ao `this` altera-se: **o `this` de uma _arrow function_ é sempre o `this` que existia no momento da definição**. Sendo assim o `this` não muda dependendo da forma como a função é chamada
+
+---
+
+**Recursos**
+
+- [Código da aula](https://github.com/isel-leic-pi/PI-1819v-LI51N/commit/50fd155fe3c1b2daaefa9587574a5d5fd70f2e11)
+- [Eloquent Java Script]
+  - [Capítulo 4](https://eloquentjavascript.net/04_data.html)
+  - [Capítulo 6](https://eloquentjavascript.net/06_object.html)
