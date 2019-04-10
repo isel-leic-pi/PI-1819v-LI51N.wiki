@@ -10,8 +10,9 @@
 - [Aula 09 - Node.js: Networking](#aula-09---nodejs-networking)
 - [Aula 10 - Node.js: Networking - part 2](#aula-10---nodejs-networking---part-2)
 - [Aula 11 - URI. HTTP (Introdução)](#aula-11---uri-http-introdu%C3%A7%C3%A3o)
-  - [```](#)
 - [Aula 12 - HTTP: resposta HTTP; métodos e sua semântica](#aula-12---http-resposta-http-m%C3%A9todos-e-sua-sem%C3%A2ntica)
+- [Aula 13 - Aula prática](#aula-13---aula-pr%C3%A1tica)
+- [Aula 14 - NPM. Utilização do módulo `request`](#aula-14---npm-utiliza%C3%A7%C3%A3o-do-m%C3%B3dulo-request)
 
 ---
 
@@ -361,6 +362,7 @@ _27-03-2019 (20:00/23h00 - G.2.06)_
   URL = scheme:[//[userinfo@]host[:port]]path[?query][#fragment]
 
   ```
+  
 ---
 
 - HTTP (_Hypertext Transfer Protocol_)
@@ -388,25 +390,24 @@ _27-03-2019 (20:00/23h00 - G.2.06)_
 
 - Pedidos e resposta HTTP via _telnet_:
   
-```
-> set crlf
-> open www.example.com 80
-> PRES ENTER
-> GET / HTTP/1.1
-> Host: www.example.com
-> duas vezes CRLF
+``` http
+    > set crlf
+    > open www.example.com 80
+    > PRES ENTER
+    > GET / HTTP/1.1
+    > Host: www.example.com
+    > duas vezes CRLF
 
+    HTTP/1.1 303 See Other
+    Content-Type: text/html; charset=UTF-8
+    Location: https://www.isel.pt/
+    Server: Microsoft-IIS/8.5
+    Date: Fri, 29 Mar 2019 19:01:20 GMT
+    Connection: close
+    Content-Length: 143
 
-HTTP/1.1 303 See Other
-Content-Type: text/html; charset=UTF-8
-Location: https://www.isel.pt/
-Server: Microsoft-IIS/8.5
-Date: Fri, 29 Mar 2019 19:01:20 GMT
-Connection: close
-Content-Length: 143
-
-<head><title>Document Moved</title></head>
-<body><h1>Object Moved</h1>This document may be found <a HREF="https://www.isel.pt/">here</a></body>
+    <head><title>Document Moved</title></head>
+    <body><h1>Object Moved</h1>This document may be found <a HREF="https://www.isel.pt/">here</    a></body>
 ```
 
 - Demonstração de pedidos e resposta HTTP via _curl_ e _browser_;
@@ -460,3 +461,15 @@ _29-03-2019 (18:30/20h00 - G.0.13)_
 - [HTTP Status codes](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes)
 
 ---
+
+# Aula 13 - Aula prática
+
+_03-04-2019 (20:00/23h00 - G.2.06)_
+
+- Aula prática de apoio à realização do 1º trabalho prático.
+
+---
+
+# Aula 14 - NPM. Utilização do módulo `request`
+
+
