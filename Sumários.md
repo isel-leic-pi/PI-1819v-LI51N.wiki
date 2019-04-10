@@ -11,6 +11,7 @@
 - [Aula 10 - Node.js: Networking - part 2](#aula-10---nodejs-networking---part-2)
 - [Aula 11 - URI. HTTP (Introdução)](#aula-11---uri-http-introdu%C3%A7%C3%A3o)
   - [```](#)
+- [Aula 12 - HTTP: resposta HTTP; métodos e sua semântica](#aula-12---http-resposta-http-m%C3%A9todos-e-sua-sem%C3%A2ntica)
 
 ---
 
@@ -427,3 +428,35 @@ Content-Length: 143
 
 ---
 
+# Aula 12 - HTTP: resposta HTTP; métodos e sua semântica
+
+_29-03-2019 (18:30/20h00 - G.0.13)_
+
+- Gamas de códigos de estado HTTP: 100, 200, 300, 400 e 500.
+- HTTP status code `200 ok` e `201 Created`.
+
+- Classificação dos métodos HTTP e conteúdo do *body*:
+
+|Método   | Seguro   | Idempotente  | Body     |
+|---------|----------|--------------|----------|
+| GET     |    v     |   v          |          |
+| PUT     |          |   v          |    v     |
+| DELETE  |          |   v          |          |
+| POST    |          |              |    v     |
+
+- Semântica do métodos HTTP (RESTFull API - baseada em HTTP + recursos identificados por URI)
+  - GET - Obtenção de uma representação do recurso identificado pelo Uri do pedido
+  - PUT - Criação ou atualização (total) de um recurso identificado pelo Uri do pedido
+    - Permite criar o recurso quando o seu URI é conhecido antes de este existir
+  - DELETE - Remoção de um recurso identificado pelo Uri do pedido
+  - POST - Adição de um recurso como subordinado do recurso identificado pelo Uri do pedido
+    - Forma de criar um recurso quando o URI deste não é conhecido antes de este existir
+
+---
+
+**Recursos**
+
+- [Métodos HTTP](https://www.w3.org/Protocols/rfc2616/rfc2616-sec9.html#sec9)
+- [HTTP Status codes](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes)
+
+---
