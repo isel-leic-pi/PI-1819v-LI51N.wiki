@@ -9,6 +9,8 @@
 - [Aula 08 - Node.js: Objeto `process`. Criação de módulos](#aula-08---nodejs-objeto-process-cria%C3%A7%C3%A3o-de-m%C3%B3dulos)
 - [Aula 09 - Node.js: Networking](#aula-09---nodejs-networking)
 - [Aula 10 - Node.js: Networking - part 2](#aula-10---nodejs-networking---part-2)
+- [Aula 11 - URI. HTTP (Introdução)](#aula-11---uri-http-introdu%C3%A7%C3%A3o)
+  - [```](#)
 
 ---
 
@@ -332,3 +334,96 @@ _22-03-2019 (18:30/20h00 - G.0.13)_
   - [Node.js 8 the right way (2nd Edition)](https://pragprog.com/book/jwnode2/node-js-8-the-right-way)
   - Capítulo 3 - Implementing a Messaging Protocol
 - [TPC 4](tpc#tpc-04)
+
+---
+
+# Aula 11 - URI. HTTP (Introdução)
+
+_27-03-2019 (20:00/23h00 - G.2.06)_
+
+- _World Wide Web_
+  - Perspetiva Histórica
+  - Princípios da _World Wide Web_
+    - Identificação - URI
+    - Interação - HTTP
+    - Formatos - HTML, Json, Texto, etc.
+
+- URI (Uniform Resource Identifier) - Identificador único de um recurso
+  - URN (Uniform Resource Name) - Identifica o recurso por nome
+  - URL ( Uniform Resource Locator) - Identifica o recurso indicando a forma de acesso e a sua localização 
+
+- URL
+  - Sintaxe:
+
+  ``` url
+
+  URL = scheme:[//[userinfo@]host[:port]]path[?query][#fragment]
+
+  ```
+---
+
+- HTTP (_Hypertext Transfer Protocol_)
+  - Características do HTTP:
+    - nível aplicacional
+    - **_stateless_**
+    - pedido-resposta
+    - o protocolo subjacente deve suportar entrega fiável – e.g. TCP.
+  - Sintaxe de um pedido HTTP:
+    `<Request Line>\r\n`
+    `[<HeaderFields>\r\n]+`
+  
+    - `Request Line: <RequestMethod> <Uri> <HttpVersion>`
+      - RequestMethod: 'GET´| ´POST` | `PUT` | `DELETE`, ...
+      - Uri: Uri absoluto para o recurso ou apenas a componente da _path_ e seguintes
+      - HTTP/1.1
+    - HeaderFields: Pares `<Name>: <Value>`
+      - Headers pedido: _Host_, _Accept_, Cookie, etc
+      - Headers resposta: _Server_, _Set-Cookie_, _Cache-Control_
+      - Headers entidade (podem ser usados nos pedidos e respostas): _Content-Type_, _Content-Length_, _Content_Encoding_
+
+- Sintaxe de uma resposta HTTP:
+  - `Response Line: <HttpVersion> <StatusCode> <StatusMessage>`
+  - `[<HeaderFields>\r\n]+`
+
+- Pedidos e resposta HTTP via _telnet_:
+  
+```
+> set crlf
+> open www.example.com 80
+> PRES ENTER
+> GET / HTTP/1.1
+> Host: www.example.com
+> duas vezes CRLF
+
+
+HTTP/1.1 303 See Other
+Content-Type: text/html; charset=UTF-8
+Location: https://www.isel.pt/
+Server: Microsoft-IIS/8.5
+Date: Fri, 29 Mar 2019 19:01:20 GMT
+Connection: close
+Content-Length: 143
+
+<head><title>Document Moved</title></head>
+<body><h1>Object Moved</h1>This document may be found <a HREF="https://www.isel.pt/">here</a></body>
+```
+
+- Demonstração de pedidos e resposta HTTP via _curl_ e _browser_;
+- Parâmetros em _query-string_
+- **URIs**, **recursos** e sua **representação**. 
+- Exemplo do mesmo *recurso* com duas representações XML ou json:
+  - [api.worldweatheronline.com/past-weather.ashx?format=xml](http://api.worldweatheronline.com/premium/v1/past-weather.ashx?q=37.017,-7.933&date=2018-04-01&enddate=2018-04-30&tp=24&format=xml&key=2b47b86dfc2a4212b9f95738181610)
+  - [api.worldweatheronline.com/past-weather.ashx?format=json](http://api.worldweatheronline.com/premium/v1/past-weather.ashx?q=37.017,-7.933&date=2018-04-01&enddate=2018-04-30&tp=24&format=json&key=2b47b86dfc2a4212b9f95738181610)
+
+---
+
+** Recursos **
+
+- [Information Management: A Proposal](https://www.w3.org/History/1989/proposal.html)
+- [Architecture of the World Wide Web, Volume One](https://www.w3.org/TR/webarch/)
+- [URI](https://en.wikipedia.org/wiki/Uniform_Resource_Identifier)
+- [URL](https://en.wikipedia.org/wiki/URL)
+- [URI Schemes @ IANA](https://www.iana.org/assignments/uri-schemes/uri-schemes.xhtml)
+
+---
+
