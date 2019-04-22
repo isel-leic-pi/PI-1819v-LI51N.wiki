@@ -30,7 +30,7 @@ Resumo dos artefactos a submeter na entrega:
 * Wiki com a documentação da API da aplicação YAMA
 * Projeto Postman de validação da API da aplicação YAMA
 
-**Data limite de entrega da 1ª parte: 24/04/2019-23h59**.
+**Data limite de entrega da 1ª parte: 28/04/2019-23h59**.
 
 # Requisitos Funcionais
 
