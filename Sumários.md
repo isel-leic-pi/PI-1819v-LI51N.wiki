@@ -14,6 +14,7 @@
 - [Aula 13 - Aula prática](#aula-13---aula-pr%C3%A1tica)
 - [Aula 14 - NPM. Utilização do módulo `request`](#aula-14---npm-utiliza%C3%A7%C3%A3o-do-m%C3%B3dulo-request)
 - [Aula 15 - ElasticSearch](#aula-15---elasticsearch)
+- [Aula 16 - Aula prática](#aula-16---aula-pr%C3%A1tica)
 
 ---
 
@@ -538,5 +539,13 @@ _10-04-2019 (20:00/23h00 - G.2.06)_
   - [Postman site](https://www.getpostman.com/)
   - [Coleção ElasticSearch](docs/ElasticSearch.postman_collection.json) - Formato para importação no Postman
   - [Environment ElasticSearch](docs/ElasticSearch-Localhost.postman_environment.json) - Formato para importação no Postman
+
+---
+
+# Aula 16 - Aula prática
+
+_12-04-2019 (18:30/20h00 - LS2)_
+
+- Aula prática de apoio à realização do 1º trabalho prático.
 
 ---
