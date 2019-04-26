@@ -13,6 +13,7 @@
 - [Aula 12 - HTTP: resposta HTTP; métodos e sua semântica](#aula-12---http-resposta-http-m%C3%A9todos-e-sua-sem%C3%A2ntica)
 - [Aula 13 - Aula prática](#aula-13---aula-pr%C3%A1tica)
 - [Aula 14 - NPM. Utilização do módulo `request`](#aula-14---npm-utiliza%C3%A7%C3%A3o-do-m%C3%B3dulo-request)
+- [Aula 15 - ElasticSearch](#aula-15---elasticsearch)
 
 ---
 
@@ -493,5 +494,49 @@ _05-04-2019 (18:30/20h00 - G.0.13)_
 - [Código da aula](https://github.com/isel-leic-pi/PI-1819v-LI51N/commit/dccbc3a20fdf44436f0578b61cf7afa8080a24ce)
 - [`npm` documentation](https://docs.npmjs.com/)
 - [Modulo Request](https://www.npmjs.com/package/request)
+
+---
+
+# Aula 15 - ElasticSearch
+
+_10-04-2019 (20:00/23h00 - G.2.06)_
+
+- ElasticSearch - _schema-free_ + RESTful + NoSQL
+- ElasticSearch - Armazena e indexa documentos JSON via HTTP
+- _run_: `> elasticsearch`
+- RESTFull API
+- Elastic - Recursos = Documentos JSON
+- Documentos JSON URI = `elastic host``/``indice``/``type`
+   - `curl http://localhost:9200/_cat` -- informação do cluster
+   - `curl http://localhost:9200/_cat/indices` -- listar índices
+   - `curl http://localhost:9200/_all` -- detalhes de todos os índice
+   - `curl http://localhost:9200/notes` -- detalhes de um índice, e.g. `books`
+   - `curl http://localhost:9200/books/_search` -- listar documentos de um índice, e.g. `books`
+   - `curl http://localhost:9200/books/book/pg1001` -- detalhes de um documento com `_id` = `pg1001` e `type` = `book`
+- Manipular: 
+  - `curl -X PUT http://localhost:9200/books` -- Criar um índice, e.g. `books`
+  - `curl -X DELETE http://localhost:9200/books/book/n001` -- Apagar o documento com `_id` = `n001`
+   - `curl -X POST` versus `PUT` para criar um documento com o conteúdo do ficheiro `The-Art-of-War.json`.
+
+```curl
+> curl -X PUT --data "@book1.json" -H "Content-Type: application/json" http://localhost:9200/books/book/b01
+> curl -X POST --data "@book2.json" -H "Content-Type: application/json" http://localhost:9200/books/book
+```
+
+- Postman
+  - Criação de coleções de pedidos
+  - Definição de variáveis em _environments_
+
+---
+**Recursos**
+
+- [REST](https://en.wikipedia.org/wiki/Representational_state_transfer)
+- ElasticSearch
+  - [Principais Conceitos](https://www.elastic.co/guide/en/elasticsearch/reference/current/_basic_concepts.html)
+  - [API Documentation](https://www.elastic.co/guide/en/elasticsearch/reference/current/docs.html)
+- Postman
+  - [Postman site](https://www.getpostman.com/)
+  - [Coleção ElasticSearch](docs/ElasticSearch.postman_collection.json) - Formato para importação no Postman
+  - [Environment ElasticSearch](docs/ElasticSearch-Localhost.postman_environment.json) - Formato para importação no Postman
 
 ---
