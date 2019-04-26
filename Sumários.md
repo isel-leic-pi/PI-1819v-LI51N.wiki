@@ -464,7 +464,7 @@ _29-03-2019 (18:30/20h00 - G.0.13)_
 
 # Aula 13 - Aula prática
 
-_03-04-2019 (20:00/23h00 - G.2.06)_
+_03-04-2019 (20:00/23h00 - LS2)_
 
 - Aula prática de apoio à realização do 1º trabalho prático.
 
@@ -472,4 +472,26 @@ _03-04-2019 (20:00/23h00 - G.2.06)_
 
 # Aula 14 - NPM. Utilização do módulo `request`
 
+_05-04-2019 (18:30/20h00 - G.0.13)_
 
+- Node Package Manager (`npm`)
+  - É constituído por 3 componentes:
+    - [website](https://npmjs.com/)
+    - [Command Line Interface (CLI)](https://docs.npmjs.com/cli/npm)
+    - [Registry](https://docs.npmjs.com/misc/registry)
+  - npm CLI
+    - `npm init` - Cria um ficheiro package.json 
+    - `npm install mocha --save-dev --save-exact` - instala o módulo `mocha` como dependência de desenvolvimento e grava a versão exata.
+
+- Utilização do módulo `Request` para realização de pedidos HTTP
+  - Simplificação da utilização do módulo `http`
+
+---
+
+**Recursos**
+
+- [Código da aula](https://github.com/isel-leic-pi/PI-1819v-LI51N/commit/dccbc3a20fdf44436f0578b61cf7afa8080a24ce)
+- [`npm` documentation](https://docs.npmjs.com/)
+- [Modulo Request](https://www.npmjs.com/package/request)
+
+---
