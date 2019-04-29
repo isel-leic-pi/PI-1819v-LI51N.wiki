@@ -16,6 +16,7 @@
 - [Aula 15 - ElasticSearch](#aula-15---elasticsearch)
 - [Aula 16 - Aula prática](#aula-16---aula-pr%C3%A1tica)
 - [Aula 17 - Aula prática](#aula-17---aula-pr%C3%A1tica)
+- [Aula 18 - Módulo Express](#aula-18---m%C3%B3dulo-express)
 
 ---
 
@@ -557,4 +558,37 @@ _17-04-2019 (20:00/23h00 - LS2)_
 
 - Aula prática de apoio à realização do 1º trabalho prático.
 
+---
+
+# Aula 18 - Módulo Express
+
+_26-04-2019 (18:30/20h00 - G.2.06)_
+
+- Módulo Express:
+  - Módulo que disponibiliza uma *framework web* robusta e extensível
+  - _Middlewares_
+    - São funções que têm acesso ao objeto `Request` (`req`) e `Response` (`res`) e a função `next`, no cíclo de atendimento de um pedido HTTP.
+    - função com o descritor `(req, resp, next) => void`
+    - Podem realizar as seguintes tarefas:
+      - Executar código
+      - Alterar os objetos `Request` e `Response`
+      - Terminar o pedido (enviando a resposta)
+      - Invocar o _middleware_ seguinte
+- Implementação de um middleware que mede e mostra na consola o tempo que demora o processamento de cada pedido HTTP, utilizando duas estratégias:
+  - Substituição do método `send` do objeto `Response`
+    - Solução não é completa uma vex que o pedido pode ser terminado com a invocação de vários métodos do objeto `Response`
+  - Registo no evento `finsh` do objeto `Response`
+
+---
+**Recursos**
+
+- [Código da aula](https://github.com/isel-leic-pi/PI-1819v-LI51N/commit/5013722f24389a0723b914cbef0308ceb36e5dfb)
+  - [Módulo Express](http://expressjs.com/)
+  - [_Middlewares_](http://expressjs.com/en/guide/writing-middleware.html)
+  - [Routing_](http://expressjs.com/en/guide/routing.html)
+- [Node.js 8 the right way (2nd Edition)](https://pragprog.com/book/jwnode2/node-js-8-the-right-way)
+  - Capítulo 7 - Developing RESTful Web Services
+    - Advantages of Express
+    - Serving APIs with Express
+  
 ---
