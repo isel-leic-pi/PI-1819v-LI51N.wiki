@@ -4,6 +4,7 @@ Todas as notícias da turma LI51N de PI são publicadas nesta página.
 - [Formação dos grupos e criação dos repositórios no Github](#forma%C3%A7%C3%A3o-dos-grupos-e-cria%C3%A7%C3%A3o-dos-reposit%C3%B3rios-no-github)
 - [Trabalho Prático - Parte 1</a>](#trabalho-pr%C3%A1tico---parte-1a)
 - [Alteração do prazo da entrega da 1ª parte do trabalho prático](#altera%C3%A7%C3%A3o-do-prazo-da-entrega-da-1%C2%AA-parte-do-trabalho-pr%C3%A1tico)
+- [Trabalho Prático - Partes 2 e 3](#trabalho-pr%C3%A1tico---partes-2-e-3)
 
 ---
 
@@ -33,3 +34,12 @@ Já está disponível o das [parte 1](PI-1819-2-Trab-P1) do trabalho prático.
 <small>_22/04/2019_</small>
 
 A data limite para entrega da 1ª parte do trabalho prático foi alterada para dia 28/04, até às 23h59.
+
+---
+
+# Trabalho Prático - Partes 2 e 3
+
+<small>_07/05/2019_</small>
+
+Já está disponível o das [parte 2](PI-1819-2-Trab-P2&3#parte-2) e [parte 3](PI-1819-2-Trab-P2&3#parte-3) do trabalho prático.
+
