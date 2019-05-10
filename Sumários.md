@@ -17,6 +17,7 @@
 - [Aula 16 - Aula prática](#aula-16---aula-pr%C3%A1tica)
 - [Aula 17 - Aula prática](#aula-17---aula-pr%C3%A1tica)
 - [Aula 18 - Módulo Express](#aula-18---m%C3%B3dulo-express)
+- [Aula 19 - Módulo Express: Middlewares, Routing](#aula-19---m%C3%B3dulo-express-middlewares-routing)
 
 ---
 
@@ -577,7 +578,7 @@ _26-04-2019 (18:30/20h00 - G.2.06)_
 - Implementação de um middleware que mede e mostra na consola o tempo que demora o processamento de cada pedido HTTP, utilizando duas estratégias:
   - Substituição do método `send` do objeto `Response`
     - Solução não é completa uma vex que o pedido pode ser terminado com a invocação de vários métodos do objeto `Response`
-  - Registo no evento `finsh` do objeto `Response`
+  - Registo no evento `finish` do objeto `Response`
 
 ---
 **Recursos**
@@ -591,4 +592,42 @@ _26-04-2019 (18:30/20h00 - G.2.06)_
     - Advantages of Express
     - Serving APIs with Express
   
+---
+
+# Aula 19 - Módulo Express: Middlewares, Routing
+
+_03-05-2019 (18:30/20h00 - G.2.06)_
+
+- _Built-in middlewares_
+  - `express.static` - serve conteúdos estático 
+  - `express.json` - _parsing_ de _payloads_ JSON
+  - `express.urlencoded` - _parsing_ de _URL-encoded payloads_
+- _Routing_
+  - Determina como a aplicação responde a um pedido para um _endpoint_
+  - Registo de rotas/_endpoints_
+    - Método HTTP
+    - _path_
+    - _handler_ - função que é invocada quando há um pedido para a rota registada
+- Passagem de parâmetros/dados por:
+  - _route parameters_
+  - query-string
+  - corpo do pedido
+- Acesso ao corpo do pedido HTTP `req.body`
+  - É necessário um _middleware_ para cada `content-type`
+  - Utilização do _middleware built-in_ `express.json()`
+
+- Implementação da aplicação de gestão de livros utilizando o módulo express.
+
+---
+**Recursos**
+
+- [Código da aula](https://github.com/isel-leic-pi/PI-1819v-LI51N/commit/60bc08a66f5d80ba4ccfcfaf503e14ef819790be)
+- [Módulo Express](http://expressjs.com/)
+  - [_Middlewares_](http://expressjs.com/en/guide/writing-middleware.html)
+  - [Routing_](http://expressjs.com/en/guide/routing.html)
+- [Node.js 8 the right way (2nd Edition)](https://pragprog.com/book/jwnode2/node-js-8-the-right-way)
+  - Capítulo 7 - Developing RESTful Web Services
+    - Advantages of Express
+    - Serving APIs with Express
+
 ---
