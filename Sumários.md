@@ -18,6 +18,7 @@
 - [Aula 17 - Aula prática](#aula-17---aula-pr%C3%A1tica)
 - [Aula 18 - Módulo Express](#aula-18---m%C3%B3dulo-express)
 - [Aula 19 - Módulo Express: Middlewares, Routing](#aula-19---m%C3%B3dulo-express-middlewares-routing)
+- [Aula 20 - Promises. Testes com Mocha e Chai](#aula-20---promises-testes-com-mocha-e-chai)
 
 ---
 
@@ -631,3 +632,63 @@ _03-05-2019 (18:30/20h00 - G.2.06)_
     - Serving APIs with Express
 
 ---
+
+# Aula 20 - Promises. Testes com Mocha e Chai
+
+_08-05-2019 (20:00/23h00 - G.2.06)_
+
+- Express _Built-in middlewares_: Exemplos de utilização
+  - `express.static` - serve conteúdos estático 
+  - `express.json` - _parsing_ de _payloads_ JSON
+  - `express.urlencoded` - _parsing_ de _URL-encoded payloads_
+
+---
+
+- Execução de uma função termina com: conclusão (_sucesso_) `^` exceção (_falha_);
+- Modelos assíncronos: 
+  1. _callback_ `(err, data) => {...}` -- `err` e `data` traduzem os 2 casos de _sucesso_ ou _falha_.
+  2. `EventEmitters` usam dois eventos distintos `.on('error')` e `.on('data')`.
+  3. `Promise` é um objecto que encapsula os dois possíveis resultados: _sucesso_ ou _falha_
+  4. `async` / `await` -- semelhante ao idioma síncrono.
+
+- Uma `Promise` pode:
+  - ser concluída com sucesso (`resolved`) ou falha (`rejected`)
+  - adicionar um callback a cada caso através de `.then()` ou `.catch()`
+  - ter um dos 3 estados: `pending`, `resolved`, ou  `rejected`
+- Exemplo `processBook`
+  - Modo síncrono
+  - Modo assíncrono com callback
+  - Modo assíncrono com `Promise`
+
+---
+
+- **Mocha**
+  - _Framework_ de testes para JavaScript, que pode ser executa em Node.js ou no _browser_
+  - Os ficheiros com testes são designados de **_spec files_**
+  - Um conjunto de testes (_suite_) é definido pela função `describe`
+  - Cada teste é definido pela função `it`
+  - Execução dos testes: `./node_modules/.bin/mocha` - Executa todas as _specs_ na pasta `test`
+
+- **Chai**
+  - Biblioteca de asserções que suporta 2 estilos de testes:
+    - Behavior Driven Design (BDD): Expect/Should
+    - Test Driven Design (TDD): Assert
+
+---
+
+**Recursos**
+
+- Código da aula
+  - [Commit 1](https://github.com/isel-leic-pi/PI-1819v-LI51N/commit/a7a3b7418dbb9bd4f4609440fe1e3f87ab146a52)
+  - [Commit 2](https://github.com/isel-leic-pi/PI-1819v-LI51N/commit/76b9ca194acc1574d695140c0aac291d9246cae2)
+  - [Commit 3](https://github.com/isel-leic-pi/PI-1819v-LI51N/commit/d0ff256f1024c99c86a7e4583b9df41645823123)
+- [Promise](https://devdocs.io/javascript-promise/)
+- [Node.js 8 the right way (2nd Edition)](https://pragprog.com/book/jwnode2/node-js-8-the-right-way)
+  - Capítulo 7
+    - Simplifying Code Flows with Promises
+  - Capítulo 5 - Behavior-Driven Development with Mocha and Chai
+- [Mocha](https://mochajs.org/)
+- [Chai](https://www.chaijs.com/api/)
+
+---
+
