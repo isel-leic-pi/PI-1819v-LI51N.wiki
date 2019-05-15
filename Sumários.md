@@ -19,6 +19,7 @@
 - [Aula 18 - Módulo Express](#aula-18---m%C3%B3dulo-express)
 - [Aula 19 - Módulo Express: Middlewares, Routing](#aula-19---m%C3%B3dulo-express-middlewares-routing)
 - [Aula 20 - Promises. Testes com Mocha e Chai](#aula-20---promises-testes-com-mocha-e-chai)
+- [Aula 21 - `Promise.all()`. Node scripts](#aula-21---promiseall-node-scripts)
 
 ---
 
@@ -692,3 +693,32 @@ _08-05-2019 (20:00/23h00 - G.2.06)_
 
 ---
 
+# Aula 21 - `Promise.all()`. Node scripts 
+
+_10-05-2019 (18:30/20h00 - G.2.06)_
+
+- Promises (continuação).
+  - `Promise.all()` substituição do `parallel()`
+
+- npm Scripts
+  - Scripts pre-definidos: `install`, `run`, `start`, `test`, etc.
+    - Todos têm as versões `pre` (corre antes) e `post`
+    - Para executar: `npm <predefined script name>`
+  - Scripts arbitrários (definidos pelo programador)
+    - Para executar: `npm run <custom script name>`
+- Alterações ao `package.json` da aplicação `books`:
+  - Correr a aplicação: `npm start`
+  - Correr os testes: `npm test`
+  - Correr os testes continuamente (*continuous testing*): `npm run test:watch`
+
+- Transformar a API do serviço `books-service` de _callback_ para `Promise`
+- Testes a `books-service` com mock das dependências
+
+---
+
+**Recursos**
+
+- [Código da aula](https://github.com/isel-leic-pi/PI-1819v-LI51N/commit/a6182a2dc6ff3a58df7e69db4d7465932f18ed85)
+- [npm-scripts](https://docs.npmjs.com/misc/scripts)
+
+---
