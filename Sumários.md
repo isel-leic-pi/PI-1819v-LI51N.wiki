@@ -20,6 +20,7 @@
 - [Aula 19 - Módulo Express: Middlewares, Routing](#aula-19---m%C3%B3dulo-express-middlewares-routing)
 - [Aula 20 - Promises. Testes com Mocha e Chai](#aula-20---promises-testes-com-mocha-e-chai)
 - [Aula 21 - `Promise.all()`. Node scripts](#aula-21---promiseall-node-scripts)
+- [Aula 22 - Aplicação B4. Async/await. Cookies HTTP](#aula-22---aplica%C3%A7%C3%A3o-b4-asyncawait-cookies-http)
 
 ---
 
@@ -693,7 +694,7 @@ _08-05-2019 (20:00/23h00 - G.2.06)_
 
 ---
 
-# Aula 21 - `Promise.all()`. Node scripts 
+# Aula 21 - `Promise.all()`. Node scripts
 
 _10-05-2019 (18:30/20h00 - G.2.06)_
 
@@ -720,5 +721,55 @@ _10-05-2019 (18:30/20h00 - G.2.06)_
 
 - [Código da aula](https://github.com/isel-leic-pi/PI-1819v-LI51N/commit/a6182a2dc6ff3a58df7e69db4d7465932f18ed85)
 - [npm-scripts](https://docs.npmjs.com/misc/scripts)
+
+---
+
+# Aula 22 - Aplicação B4. Async/await. Cookies HTTP
+
+_15-05-2019 (20:00/23h00 - G.2.06)_
+
+- Aplicação Better Book Bundle Builder (b4) - Node.js 8 the right way (2nd Edition)] - Capítulo 7
+  - Com callbacks
+  - Com promises
+  - Através da construção async/await da linguagem JavaScript
+
+---
+
+- `async` / `await` -- construção da linguagem que permite ter uma chamada assíncrona, escrita num idioma semelhante ao síncrono.
+  - O código que fica a seguir a um `await` é executado na continuação da Promise
+  - `await`só pode ser chamado em funções `async`
+
+---
+
+- Utilização do Middleware morgan para logging  
+
+---
+
+- Introdução à manutenção de estado no cliente (browser) através de _Cookies_ HTTP
+  - Mecanismo do protocolo HTTP para que as aplicações possam manter estado do cliente, armazenando informação no cliente na forma de pares nome=valor.
+  > It remembers statefull information for the stateless HTTP protocol.
+  - Criação do _Cookie_: _Header_ `Set-Cookie` na resposta HTTP
+  - Envio de Cookies: _Header_ `Cookie` no pedido HTTP
+  - Parametrização de _cookies_ com: `expires`, `domain` e `path`
+
+- Utilização de _cookies_ com o módulo Express  
+  - Módulo node.js `cookie-parser`
+  - Exemplos de utilização:
+    - Leitura: req.cookies
+    - Escrita: resp.cookie(nome, valor)
+
+- Aplicação de gestão de b4 "lembra-se" das pesquisas realizadas.
+
+---
+**Recursos**
+
+- Código da aula
+  - [Commit 1](https://github.com/isel-leic-pi/PI-1819v-LI51N/commit/95ecf8fcc447f5114ae31da4aed78a089ab161a5)
+  - [Commit 2](https://github.com/isel-leic-pi/PI-1819v-LI51N/commit/5c12eb7b2010003cf37c070cc3f3ec102044e96d)
+  - [Commit 3](https://github.com/isel-leic-pi/PI-1819v-LI51N/commit/904451b051a22f57e99c7d4bca71ee4a0d41d8e1)
+  - [Commit 4](https://github.com/isel-leic-pi/PI-1819v-LI51N/commit/ed59903de7354f5abf53fba85705bec3c4f928e3)
+- [Node.js 8 the right way (2nd Edition)](https://pragprog.com/book/jwnode2/node-js-8-the-right-way)
+  - Capítulo 7
+- [cookie-parser module](https://www.npmjs.com/package/cookie-parser)
 
 ---
