@@ -22,6 +22,7 @@
 - [Aula 21 - `Promise.all()`. Node scripts](#aula-21---promiseall-node-scripts)
 - [Aula 22 - Aplicação B4. Async/await. Cookies HTTP](#aula-22---aplica%C3%A7%C3%A3o-b4-asyncawait-cookies-http)
 - [Aula 23 - Módulos `request-promise` e `fetch`](#aula-23---m%C3%B3dulos-request-promise-e-fetch)
+- [Aula 24 - Linguagem HTML](#aula-24---linguagem-html)
 
 ---
 
@@ -793,5 +794,49 @@ _17-05-2019 (18:30/20h00 - G.2.06)_
 
 - [Módulo `request-promise`](https://github.com/request/request-promise#readme)
 - [Módulo `node-fetch`](https://www.npmjs.com/package/node-fetch)
+
+---
+
+# Aula 24 - Linguagem HTML
+
+_22-05-2019 (20:00/23h00 - G.2.06)_
+
+- _Hypertext Markup Language (HTML)_
+  - Define a estrutura e significado (semântica) dos documentos
+  - Elementos, marcas (_Tags_) e Atributos
+  - Nós de texto
+  - Estrutura obrigatória de um Documento HTML:
+    - `<!DOCTYPE html>`
+    - `<html>`
+    - `<body>`
+    - `<head>`
+    - `<meta charset="utf-8">`
+  - _self-closing elements_: `<img>`, `<br>`, `<hr>`, etc
+  - Elementos para definição da estrutura e organização semântica: `<header>`, `<section>` `<article>`, `<aside>`, `<footer>`, `<nav>` etc.
+  - Elementos sem qualquer significado semântico. Apenas servem como contentores para aplicar estilo : `<div>` e `<span>`
+  - Criação de _hyperlinks_: 
+  
+  ```html 
+  <a href="http://shayhowe.com">Shay</a>
+  ```
+
+  - _Links_ absolutos e relativos
+
+  ``` html
+    <!-- Relative Url -->
+    <a href="about.html">About</a>
+
+    <!-- Absolute Url -->
+    <a href="http://www.google.com/">Google</a>
+
+  ```
+  
+---
+**Recursos**
+
+- [Código da aula](https://github.com/isel-leic-pi/PI-1819v-LI51N/commit/46aa0234853b1f761829e1e7fade4e03b7b033fd)
+
+- [Learn to Code HTML & CSS](https://learn.shayhowe.com/html-css/)
+  - Capítulos 1 e 2.
 
 ---
