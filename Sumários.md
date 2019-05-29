@@ -21,6 +21,7 @@
 - [Aula 20 - Promises. Testes com Mocha e Chai](#aula-20---promises-testes-com-mocha-e-chai)
 - [Aula 21 - `Promise.all()`. Node scripts](#aula-21---promiseall-node-scripts)
 - [Aula 22 - Aplicação B4. Async/await. Cookies HTTP](#aula-22---aplica%C3%A7%C3%A3o-b4-asyncawait-cookies-http)
+- [Aula 23 - Módulos `request-promise` e `fetch`](#aula-23---m%C3%B3dulos-request-promise-e-fetch)
 
 ---
 
@@ -771,5 +772,26 @@ _15-05-2019 (20:00/23h00 - G.2.06)_
 - [Node.js 8 the right way (2nd Edition)](https://pragprog.com/book/jwnode2/node-js-8-the-right-way)
   - Capítulo 7
 - [cookie-parser module](https://www.npmjs.com/package/cookie-parser)
+
+---
+
+# Aula 23 - Módulos `request-promise` e `fetch`
+
+_17-05-2019 (18:30/20h00 - G.2.06)_
+
+- Alteração do módulo que realiza pedidos HTTP ao ElasticSearch (`es-data`)
+  1. Utilizando o módulo `request-promise`
+  2. Utilizando d módulo `node-fetch`.
+
+---
+**Recursos**
+
+- Código da aula
+  - [Commit 1](https://github.com/isel-leic-pi/PI-1819v-LI51N/commit/369105d488e3584f6d98f9322ac43f8bec2910b1)
+  - [Commit 2](https://github.com/isel-leic-pi/PI-1819v-LI51N/commit/0cd8b77a9e56da80144e0fdeaedc53a2951aa72c)
+  - [Commit 3](https://github.com/isel-leic-pi/PI-1819v-LI51N/commit/bae3c13942eb938d53defe846676203432b4278d)
+
+- [Módulo `request-promise`](https://github.com/request/request-promise#readme)
+- [Módulo `node-fetch`](https://www.npmjs.com/package/node-fetch)
 
 ---
