@@ -23,6 +23,7 @@
 - [Aula 22 - Aplicação B4. Async/await. Cookies HTTP](#aula-22---aplica%C3%A7%C3%A3o-b4-asyncawait-cookies-http)
 - [Aula 23 - Módulos `request-promise` e `fetch`](#aula-23---m%C3%B3dulos-request-promise-e-fetch)
 - [Aula 24 - Linguagem HTML](#aula-24---linguagem-html)
+- [Aula 25 - Linguagem CSS](#aula-25---linguagem-css)
 
 ---
 
@@ -840,3 +841,34 @@ _22-05-2019 (20:00/23h00 - G.2.06)_
   - Capítulos 1 e 2.
 
 ---
+
+# Aula 25 - Linguagem CSS
+
+_24-05-2019 (18:30/20h00 - G.2.06)_
+
+- _Cascading Style Sheets (CSS)_
+  - Linguagem de apresentação para definir a aparência do conteúdo
+  - CSS: _Selector_, _Properties_ e _Values_
+  - Sintaxe: `selector{propriedade:valor; ...}`
+  - Seletores simples:
+    - Tipo (elemento): `p`
+    - Classe: `.someClass`
+    - Id: `#someId`
+    - Atributos: `[attr] [attr=value] [attr~=value] [attr|=value] [attr^=value] [attr$=value] [attr*=value]`
+  - Seletores Combinados
+    - Descendentes: `p span`
+    - Filhos: `p > span`
+  - Pseudo-classes
+    - `selector:pseudo-class`: `tr:nth-child(odd)` e `tr:nth-child(even)`
+
+---
+**Recursos**
+
+- [Código da aula](https://github.com/isel-leic-pi/PI-1819v-LI51N/commit/a5d988770d8e9d83320ab3289c06f2a49665c32d)
+
+- [Learn to Code HTML & CSS](https://learn.shayhowe.com/html-css/)
+  - Capítulos 3 e 4˛
+- [CSS Selectors](https://devdocs.io/css/css_selectors)
+
+---
+
