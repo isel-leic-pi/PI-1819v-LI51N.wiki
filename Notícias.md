@@ -5,6 +5,7 @@ Todas as notícias da turma LI51N de PI são publicadas nesta página.
 - [Trabalho Prático - Parte 1</a>](#trabalho-pr%C3%A1tico---parte-1a)
 - [Alteração do prazo da entrega da 1ª parte do trabalho prático](#altera%C3%A7%C3%A3o-do-prazo-da-entrega-da-1%C2%AA-parte-do-trabalho-pr%C3%A1tico)
 - [Trabalho Prático - Partes 2 e 3](#trabalho-pr%C3%A1tico---partes-2-e-3)
+- [Alteração do prazo de entrega da 3ª parte do trabalho prático](#altera%C3%A7%C3%A3o-do-prazo-de-entrega-da-3%C2%AA-parte-do-trabalho-pr%C3%A1tico)
 
 ---
 
@@ -43,3 +44,8 @@ A data limite para entrega da 1ª parte do trabalho prático foi alterada para d
 
 Já está disponível o das [parte 2](PI-1819-2-Trab-P2&3#parte-2) e [parte 3](PI-1819-2-Trab-P2&3#parte-3) do trabalho prático.
 
+# Alteração do prazo de entrega da 3ª parte do trabalho prático
+
+<small>_09/06/2019_</small>
+
+COnforme foi anunciado nas aulas, a data limite de entrega da 3ª parte do trabalho prático, foi alterada para o dia 13/06 às 23h59.
