@@ -7,7 +7,8 @@ Todas as notícias da turma LI51N de PI são publicadas nesta página.
 - [Trabalho Prático - Partes 2 e 3](#trabalho-pr%C3%A1tico---partes-2-e-3)
 - [Alteração do prazo de entrega da 3ª parte do trabalho prático](#altera%C3%A7%C3%A3o-do-prazo-de-entrega-da-3%C2%AA-parte-do-trabalho-pr%C3%A1tico)
 - [Exames de semestres anteriores de PI](#exames-de-semestres-anteriores-de-pi)
-- [Notas e enunciado do Testde de 1ª Época](#notas-e-enunciado-do-testde-de-1%C2%AA-%C3%A9poca)
+- [Notas e enunciado do Teste de de 1ª Época](#notas-e-enunciado-do-teste-de-de-1%C2%AA-%C3%A9poca)
+- [Notas e enunciado do Teste de de 2ª Época](#notas-e-enunciado-do-teste-de-de-2%C2%AA-%C3%A9poca)
 
 ---
 
@@ -58,8 +59,14 @@ Conforme foi anunciado nas aulas, a data limite de entrega da 3ª parte do traba
 
 [Aqui](docs/PIExams.zip) encontram alguns exames de semestres anteriores da PI.
 
-# Notas e enunciado do Testde de 1ª Época
+# Notas e enunciado do Teste de de 1ª Época
 
 <small>_27/06/2019_</small>
 
 Já estão disponíveis as [notas](https://1819.moodle.isel.pt/mod/forum/discuss.php?d=11529#p12851) e o [enunciado](docs/PI-1819-2_T1.pdf) do teste de 1ª época.
+
+# Notas e enunciado do Teste de de 2ª Época
+
+<small>_15/06/2019_</small>
+
+Já estão disponíveis as [notas](https://1819.moodle.isel.pt/mod/forum/discuss.php?d=11801) e o [enunciado](docs/PI-1819-2_T2.pdf) do teste de 2ª época.
