@@ -1,14 +1,15 @@
 
 Todas as notícias da turma LI51N de PI são publicadas nesta página.
 
-- [Formação dos grupos e criação dos repositórios no Github](#forma%C3%A7%C3%A3o-dos-grupos-e-cria%C3%A7%C3%A3o-dos-reposit%C3%B3rios-no-github)
-- [Trabalho Prático - Parte 1</a>](#trabalho-pr%C3%A1tico---parte-1a)
-- [Alteração do prazo da entrega da 1ª parte do trabalho prático](#altera%C3%A7%C3%A3o-do-prazo-da-entrega-da-1%C2%AA-parte-do-trabalho-pr%C3%A1tico)
-- [Trabalho Prático - Partes 2 e 3](#trabalho-pr%C3%A1tico---partes-2-e-3)
-- [Alteração do prazo de entrega da 3ª parte do trabalho prático](#altera%C3%A7%C3%A3o-do-prazo-de-entrega-da-3%C2%AA-parte-do-trabalho-pr%C3%A1tico)
-- [Exames de semestres anteriores de PI](#exames-de-semestres-anteriores-de-pi)
-- [Notas e enunciado do Teste de de 1ª Época](#notas-e-enunciado-do-teste-de-de-1%C2%AA-%C3%A9poca)
-- [Notas e enunciado do Teste de de 2ª Época](#notas-e-enunciado-do-teste-de-de-2%C2%AA-%C3%A9poca)
+- [Formação dos grupos e criação dos repositórios no Github](#Forma%C3%A7%C3%A3o-dos-grupos-e-cria%C3%A7%C3%A3o-dos-reposit%C3%B3rios-no-Github)
+- [Trabalho Prático - Parte 1</a>](#Trabalho-Pr%C3%A1tico---Parte-1a)
+- [Alteração do prazo da entrega da 1ª parte do trabalho prático](#Altera%C3%A7%C3%A3o-do-prazo-da-entrega-da-1%C2%AA-parte-do-trabalho-pr%C3%A1tico)
+- [Trabalho Prático - Partes 2 e 3](#Trabalho-Pr%C3%A1tico---Partes-2-e-3)
+- [Alteração do prazo de entrega da 3ª parte do trabalho prático](#Altera%C3%A7%C3%A3o-do-prazo-de-entrega-da-3%C2%AA-parte-do-trabalho-pr%C3%A1tico)
+- [Exames de semestres anteriores de PI](#Exames-de-semestres-anteriores-de-PI)
+- [Notas e enunciado do Teste de de 1ª Época](#Notas-e-enunciado-do-Teste-de-de-1%C2%AA-%C3%89poca)
+- [Notas e enunciado do Teste de de 2ª Época](#Notas-e-enunciado-do-Teste-de-de-2%C2%AA-%C3%89poca)
+- [Calendário de discussões](#Calend%C3%A1rio-de-discuss%C3%B5es)
 
 ---
 
@@ -70,3 +71,9 @@ Já estão disponíveis as [notas](https://1819.moodle.isel.pt/mod/forum/discuss
 <small>_15/06/2019_</small>
 
 Já estão disponíveis as [notas](https://1819.moodle.isel.pt/mod/forum/discuss.php?d=11801) e o [enunciado](docs/PI-1819-2_T2.pdf) do teste de 2ª época.
+
+# Calendário de discussões
+
+<small>_15/06/2019_</small>
+
+Já está disponível o [calendário para discussões](CalendárioDiscussões), bem como as regras para a realização das mesmas.
