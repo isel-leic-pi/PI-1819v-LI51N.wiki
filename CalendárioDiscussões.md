@@ -6,11 +6,10 @@ O calendário de discussões de PI é o seguinte:
 | ----- |:-----:|:-----:|
 | 14h00 |   -   |       |
 | 15h00 |   -   |       |
-| 16h00 |   -   |   -   |
-| 17h00 |       |   -   |
+| 17h00 |  G04  |   -   |
 | 18h00 |       |   -   |
 | 19h00 |       |   -   |
-| 20h00 |       |   -   |
+| 20h00 |  G12  |   -   |
 | 21h00 |       |   -   |
 
 Legenda: - Horário indisponível
