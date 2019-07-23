@@ -28,4 +28,4 @@ A avaliação no exame de época especial de PI tem regras semelhantes às da é
 
 A componente teórica [T] consiste num teste escrito realizado na data da época especial de exames.
 
-A componetne prática [P] é realizada individualmente. Tem um enunciado autónomo(a definir) e deve ser entregue antes da realização da componente teórica, na data definida no respetivo enunciado.
+A componente prática [P] é realizada individualmente. Tem um enunciado autónomo(a definir) e deve ser entregue antes da realização da componente teórica, na data definida no respetivo enunciado.

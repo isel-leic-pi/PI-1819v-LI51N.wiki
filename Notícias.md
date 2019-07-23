@@ -10,6 +10,7 @@ Todas as notícias da turma LI51N de PI são publicadas nesta página.
 - [Notas e enunciado do Teste de de 1ª Época](#Notas-e-enunciado-do-Teste-de-de-1%C2%AA-%C3%89poca)
 - [Notas e enunciado do Teste de de 2ª Época](#Notas-e-enunciado-do-Teste-de-de-2%C2%AA-%C3%89poca)
 - [Calendário de discussões](#Calend%C3%A1rio-de-discuss%C3%B5es)
+- [Exame de Época Especial](#Exame-de-%C3%89poca-Especial)
 
 ---
 
@@ -77,3 +78,9 @@ Já estão disponíveis as [notas](https://1819.moodle.isel.pt/mod/forum/discuss
 <small>_15/06/2019_</small>
 
 Já está disponível o [calendário para discussões](CalendárioDiscussões), bem como as regras para a realização das mesmas.
+
+# Exame de Época Especial
+
+<small>_22/07/2019_</small>
+
+Já estão disponíveis as [regras de avaliação](Avaliação#EE) e o [enunciado da componente porática](PI-1819-2-Trab-EE) do exame de época especial.
