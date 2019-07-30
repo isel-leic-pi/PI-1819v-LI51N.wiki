@@ -1,16 +1,17 @@
 
 Todas as notícias da turma LI51N de PI são publicadas nesta página.
 
-- [Formação dos grupos e criação dos repositórios no Github](#Forma%C3%A7%C3%A3o-dos-grupos-e-cria%C3%A7%C3%A3o-dos-reposit%C3%B3rios-no-Github)
-- [Trabalho Prático - Parte 1</a>](#Trabalho-Pr%C3%A1tico---Parte-1a)
-- [Alteração do prazo da entrega da 1ª parte do trabalho prático](#Altera%C3%A7%C3%A3o-do-prazo-da-entrega-da-1%C2%AA-parte-do-trabalho-pr%C3%A1tico)
-- [Trabalho Prático - Partes 2 e 3](#Trabalho-Pr%C3%A1tico---Partes-2-e-3)
-- [Alteração do prazo de entrega da 3ª parte do trabalho prático](#Altera%C3%A7%C3%A3o-do-prazo-de-entrega-da-3%C2%AA-parte-do-trabalho-pr%C3%A1tico)
-- [Exames de semestres anteriores de PI](#Exames-de-semestres-anteriores-de-PI)
-- [Notas e enunciado do Teste de de 1ª Época](#Notas-e-enunciado-do-Teste-de-de-1%C2%AA-%C3%89poca)
-- [Notas e enunciado do Teste de de 2ª Época](#Notas-e-enunciado-do-Teste-de-de-2%C2%AA-%C3%89poca)
-- [Calendário de discussões](#Calend%C3%A1rio-de-discuss%C3%B5es)
-- [Exame de Época Especial](#Exame-de-%C3%89poca-Especial)
+- [Formação dos grupos e criação dos repositórios no Github](#forma%c3%a7%c3%a3o-dos-grupos-e-cria%c3%a7%c3%a3o-dos-reposit%c3%b3rios-no-github)
+- [Trabalho Prático - Parte 1</a>](#trabalho-pr%c3%a1tico---parte-1a)
+- [Alteração do prazo da entrega da 1ª parte do trabalho prático](#altera%c3%a7%c3%a3o-do-prazo-da-entrega-da-1%c2%aa-parte-do-trabalho-pr%c3%a1tico)
+- [Trabalho Prático - Partes 2 e 3](#trabalho-pr%c3%a1tico---partes-2-e-3)
+- [Alteração do prazo de entrega da 3ª parte do trabalho prático](#altera%c3%a7%c3%a3o-do-prazo-de-entrega-da-3%c2%aa-parte-do-trabalho-pr%c3%a1tico)
+- [Exames de semestres anteriores de PI](#exames-de-semestres-anteriores-de-pi)
+- [Notas e enunciado do Teste de de 1ª Época](#notas-e-enunciado-do-teste-de-de-1%c2%aa-%c3%89poca)
+- [Notas e enunciado do Teste de de 2ª Época](#notas-e-enunciado-do-teste-de-de-2%c2%aa-%c3%89poca)
+- [Calendário de discussões](#calend%c3%a1rio-de-discuss%c3%b5es)
+- [Exame de Época Especial](#exame-de-%c3%89poca-especial)
+- [Notas de Época Especial](#notas-de-%c3%89poca-especial)
 
 ---
 
@@ -83,4 +84,11 @@ Já está disponível o [calendário para discussões](CalendárioDiscussões), 
 
 <small>_22/07/2019_</small>
 
-Já estão disponíveis as [regras de avaliação](Avaliação#EE) e o [enunciado da componente porática](PI-1819-2-Trab-EE) do exame de época especial.
+Já estão disponíveis as [regras de avaliação](Avaliação#EE) e o [enunciado da componente prática](PI-1819-2-Trab-EE) do exame de época especial.
+
+
+# Notas de Época Especial 
+
+<small>_31/07/2019_</small>
+
+Já estão disponíveis as [notas](https://1819.moodle.isel.pt/mod/forum/discuss.php?d=11965) de Época Especial.
